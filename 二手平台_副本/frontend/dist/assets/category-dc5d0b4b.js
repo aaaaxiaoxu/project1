@@ -1,0 +1,1 @@
+import{x as t}from"./index-e074398f.js";import{b as r}from"./product-043ec270.js";const s=t("category",{state:()=>({categories:[]}),actions:{async getCategoryTreeAction(){const e=await r();return this.categories=e.data||[],e}}});export{s as u};

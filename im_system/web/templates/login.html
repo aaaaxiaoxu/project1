@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>即时通讯系统 - 登录</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="login-box">
+            <div class="logo">
+                <div class="logo-icon">💬</div>
+                <h1>即时通讯系统</h1>
+                <p class="subtitle">Lightweight IM System</p>
+            </div>
+            
+            <div class="tab-container">
+                <div class="tabs">
+                    <button class="tab-btn active" data-tab="login">登录</button>
+                    <button class="tab-btn" data-tab="register">注册</button>
+                </div>
+                
+                <form id="login-form" class="form active">
+                    <div class="form-group">
+                        <label for="login-username">用户名</label>
+                        <input type="text" id="login-username" placeholder="请输入用户名" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="login-password">密码</label>
+                        <input type="password" id="login-password" placeholder="请输入密码" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary">登录</button>
+                    <p class="form-tip">还没有账号？点击上方"注册"按钮</p>
+                </form>
+                
+                <form id="register-form" class="form">
+                    <div class="form-group">
+                        <label for="reg-username">用户名</label>
+                        <input type="text" id="reg-username" placeholder="至少3个字符" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="reg-nickname">昵称</label>
+                        <input type="text" id="reg-nickname" placeholder="显示名称（可选）">
+                    </div>
+                    <div class="form-group">
+                        <label for="reg-password">密码</label>
+                        <input type="password" id="reg-password" placeholder="至少6个字符" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="reg-confirm">确认密码</label>
+                        <input type="password" id="reg-confirm" placeholder="再次输入密码" required>
+                    </div>
+                    <button type="submit" class="btn btn-success">注册</button>
+                </form>
+            </div>
+            
+            <div class="connection-status">
+                <span id="status-dot" class="status-dot offline"></span>
+                <span id="status-text">未连接</span>
+            </div>
+        </div>
+    </div>
+    
+    <script src="/static/js/login.js"></script>
+</body>
+</html>

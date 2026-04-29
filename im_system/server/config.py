@@ -1,0 +1,46 @@
+SERVER_HOST = '0.0.0.0'
+SERVER_PORT = 8888
+MAX_CONNECTIONS = 100
+BUFFER_SIZE = 4096
+HEARTBEAT_INTERVAL = 30
+HEARTBEAT_TIMEOUT = 60
+DATABASE_PATH = 'data/im_server.db'
+LOG_PATH = 'logs/server.log'
+
+MESSAGE_TYPES = {
+    'REGISTER': 100,
+    'LOGIN': 101,
+    'LOGOUT': 102,
+    'REGISTER_SUCCESS': 200,
+    'LOGIN_SUCCESS': 201,
+    'REGISTER_FAIL': 202,
+    'LOGIN_FAIL': 203,
+    'ADD_FRIEND': 300,
+    'ACCEPT_FRIEND': 301,
+    'DELETE_FRIEND': 302,
+    'GET_FRIENDS': 303,
+    'FRIEND_REQUEST': 400,
+    'FRIEND_ACCEPTED': 401,
+    'FRIEND_LIST': 402,
+    'SEND_MESSAGE': 500,
+    'RECEIVE_MESSAGE': 501,
+    'MESSAGE_ACK': 502,
+    'USER_ONLINE': 600,
+    'USER_OFFLINE': 601,
+    'STATUS_UPDATE': 602,
+    'GET_HISTORY': 700,
+    'HISTORY_MESSAGES': 701,
+    'HEARTBEAT': 900,
+    'HEARTBEAT_ACK': 901,
+}
+
+ERROR_CODES = {
+    1001: '用户名已存在',
+    1002: '用户名或密码错误',
+    1003: '用户不存在',
+    1004: '已经是好友关系',
+    1005: '好友请求不存在',
+    1006: '消息发送失败',
+    1007: '连接已断开',
+    1008: '服务器内部错误',
+}

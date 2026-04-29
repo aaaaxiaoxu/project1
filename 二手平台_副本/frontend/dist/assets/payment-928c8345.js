@@ -1,0 +1,1 @@
+import{y as t}from"./index-e074398f.js";function a(e){return t({url:"/payments/create_payment/",method:"post",data:e})}function n(e){return t({url:"/payments/recharge/",method:"post",data:e})}function o(){return t({url:"/payments/balance/",method:"get"})}export{a as c,o as g,n as r};

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>即时通讯系统 - 主界面</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div class="main-container">
+        <div class="sidebar">
+            <div class="user-info">
+                <div class="avatar" id="user-avatar">👤</div>
+                <div class="user-details">
+                    <span class="username" id="current-username">用户名</span>
+                    <span class="status">在线</span>
+                </div>
+                <button class="btn-logout" id="btn-logout" title="退出登录">退出</button>
+            </div>
+            
+            <div class="friend-section">
+                <div class="section-header">
+                    <h3>好友列表</h3>
+                    <button class="btn-add-friend" id="btn-add-friend" title="添加好友">+</button>
+                </div>
+                <div class="friend-list" id="friend-list">
+                    <div class="loading">加载中...</div>
+                </div>
+            </div>
+            
+            <div class="pending-section" id="pending-section" style="display: none;">
+                <div class="section-header">
+                    <h3>好友请求</h3>
+                </div>
+                <div class="pending-list" id="pending-list"></div>
+            </div>
+        </div>
+        
+        <div class="chat-area">
+            <div class="chat-header" id="chat-header">
+                <span class="chat-title">选择一个好友开始聊天</span>
+                <span class="chat-status" id="chat-status"></span>
+            </div>
+            
+            <div class="chat-messages" id="chat-messages">
+                <div class="empty-chat">
+                    <div class="empty-icon">💬</div>
+                    <p>选择左侧好友开始聊天</p>
+                </div>
+            </div>
+            
+            <div class="chat-input-area">
+                <textarea id="message-input" placeholder="输入消息... (Ctrl+Enter发送)" disabled></textarea>
+                <button class="btn-send" id="btn-send" disabled>发送</button>
+            </div>
+        </div>
+    </div>
+    
+    <div class="modal" id="add-friend-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>添加好友</h3>
+                <span class="modal-close" id="modal-close">&times;</span>
+            </div>
+            <div class="modal-body">
+                <input type="text" id="friend-username" placeholder="输入好友用户名">
+                <button class="btn btn-primary" id="btn-confirm-add">添加</button>
+            </div>
+        </div>
+    </div>
+    
+    <div class="toast" id="toast"></div>
+    
+    <script src="/static/js/chat.js"></script>
+</body>
+</html>
